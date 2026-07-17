@@ -5,7 +5,7 @@
 > Connect devices directly. No VPN gateway. No port forwarding. No complicated networking.
 
 <p align="center">
-  <img src="tlanx.jpg" width="90%">
+  <img src="tlanx.jpg" width="20%">
 </p>
 
 <p align="center">
@@ -59,6 +59,10 @@ The result is:
 - End-to-end encryption
 
 ---
+
+<p align="center">
+  <img src="dash.PNG" width="100%">
+</p>
 
 # Features
 
