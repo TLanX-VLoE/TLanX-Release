@@ -487,7 +487,7 @@ Just encrypted peer-to-peer connectivity that works.
 
 Comprehensive documentation is available at:
 
-https://docs.tlanx.com
+[https://docs.tlanx.com](https://tlanx.com/docs)
 
 ---
 
