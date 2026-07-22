@@ -474,7 +474,7 @@ Just encrypted peer-to-peer connectivity that works.
 - [x] Audit Logs
 - [x] RBAC
 - [ ] Peer-Exit
-- [ ] Exploit Shield
+- [X] Exploit Shield
 - [ ] Android
 - [ ] iOS
 - [ ] Embedded Router OS
